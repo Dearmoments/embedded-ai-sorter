@@ -1,0 +1,43 @@
+# Build outputs
+build/
+build-*/
+Debug/
+Release/
+linux服务器/uart_network_m0/smarthome
+*.o
+*.obj
+*.exe
+*.dll
+*.elf
+*.bin
+*.map
+*.a
+
+# Qt generated files
+*.pro.user
+*.pro.user.*
+moc_*
+qrc_*
+ui_*.h
+.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+
+# Local IDE and caches
+.vscode/
+.idea/
+.vs/
+.cache/
+.understand-anything/
+tmp/
+
+# Local secrets
+.env
+*.local
+config.local.h
+
+# Temporary files
+*.bak
+*.tmp
+~$*
